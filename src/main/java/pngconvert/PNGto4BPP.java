@@ -66,7 +66,7 @@ public class PNGto4BPP {
 	}
 
 	// wiki link
-	private static final String WIKI_LINK = "https://github.com/fatmanspanda/ALttPNG/wiki";
+	private static final String WIKI_LINK = "https://github.com/spannerisms/ALttPNG/wiki";
 	private static final JTextField wikiPath = new JTextField(WIKI_LINK);
 	private static final JPanel wikiWarn = new JPanel(new BorderLayout());
 	static {
@@ -281,7 +281,7 @@ public class PNGto4BPP {
 		peepsList.setEditable(false);
 		peepsList.append(String.format("PNGto4BPP version %s\n", VERSION));
 		peepsList.append(String.format("ALttPNG version %s\n\n", SpriteManipulator.ALTTPNG_VERSION));
-		peepsList.append("Written by fatmanspanda"); // hey, that's me
+		peepsList.append("Written by spannerisms"); // hey, that's me
 		peepsList.append("\n\nSpecial thanks:\nMikeTrethewey"); // forced me to do this and falls in every category
 		peepsList.append("\n\nCode contribution:\n");
 		peepsList.append(String.join(", ",
@@ -307,7 +307,7 @@ public class PNGto4BPP {
 		peepsList.append("\n\nUpdates at:\n");
 		peepsList.append(String.join(", ",
 				new String[] {
-					"http://github.com/fatmanspanda/ALttPNG/wiki"
+					"http://github.com/spannerisms/ALttPNG/wiki"
 				}));
 		aboutFrame.add(peepsList);
 
